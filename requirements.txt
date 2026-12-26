@@ -1,0 +1,4 @@
+numpy>=1.26
+opencv-python>=4.8
+# only for tools/make_templates.py (letter templates, run before the app)
+Pillow>=10
