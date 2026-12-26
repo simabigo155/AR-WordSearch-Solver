@@ -40,4 +40,4 @@ python -m unittest discover -s tests -v
 python run_video.py --source 0     # S يحفظ لقطة خام في results/snapshots
 python evaluate_snapshots.py --words data/input/words_example_2.txt
 ```
-عدّل data/input/ground_truth.txt ليطابق الورقة (الموجود حالياً لورقة example_2).
+
